@@ -1,0 +1,151 @@
+/* Task & Earn Manager - Admin Styles */
+
+.tem-admin-wrap {
+    max-width: 1200px;
+}
+
+.tem-admin-wrap h1 {
+    margin-bottom: 20px;
+    color: #212121;
+}
+
+/* Stats Grid */
+.tem-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    margin: 20px 0 30px;
+}
+
+.tem-stat-card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 24px;
+    text-align: center;
+    border-top: 4px solid #66bb6a;
+}
+
+.tem-stat-card h3 {
+    font-size: 2rem;
+    margin: 0 0 8px;
+    color: #212121;
+}
+
+.tem-stat-card p {
+    margin: 0;
+    color: #757575;
+    font-size: 0.95rem;
+}
+
+/* Badges */
+.tem-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.tem-badge-pending {
+    background: #fff3e0;
+    color: #e65100;
+}
+
+.tem-badge-active {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.tem-badge-approved {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.tem-badge-rejected {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.tem-badge-suspended {
+    background: #f5f5f5;
+    color: #616161;
+}
+
+/* Links */
+.tem-link-warning {
+    color: #f57c00;
+}
+
+.tem-link-success {
+    color: #388e3c;
+}
+
+.tem-link-danger {
+    color: #d32f2f;
+}
+
+/* Modal */
+#tem-review-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tem-modal-content {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+.tem-modal-content h3 {
+    margin-top: 0;
+    color: #212121;
+}
+
+.tem-modal-content textarea {
+    width: 100%;
+    margin: 15px 0;
+}
+
+/* Form */
+.tem-form .form-table th {
+    padding: 15px 10px 15px 0;
+}
+
+.tem-form .form-table td {
+    padding: 10px;
+}
+
+.tem-form input[type="text"],
+.tem-form input[type="number"],
+.tem-form input[type="datetime-local"],
+.tem-form select,
+.tem-form textarea {
+    min-height: 36px;
+    padding: 6px 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Subsubsub */
+.subsubsub a.current {
+    font-weight: 700;
+    color: #212121;
+}
+
+/* Buttons spacing */
+.tem-approve-btn {
+    margin-right: 5px;
+}

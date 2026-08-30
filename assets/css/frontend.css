@@ -1,0 +1,333 @@
+/* Task & Earn Manager - Frontend Styles */
+
+.tem-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+    color: #212121;
+}
+
+.tem-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #e8f5e9;
+}
+
+.tem-header h2 {
+    margin: 0;
+    font-size: 1.8rem;
+    color: #212121;
+}
+
+/* Task Grid */
+.tem-task-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 24px;
+}
+
+.tem-task-card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 24px;
+    position: relative;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.tem-task-card:hover {
+    box-shadow: 0 8px 30px rgba(102, 187, 106, 0.15);
+    transform: translateY(-3px);
+}
+
+.tem-task-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: #66bb6a;
+}
+
+.tem-task-reward {
+    display: inline-flex;
+    align-items: center;
+    background: #e8f5e9;
+    color: #2e7d32;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    margin-bottom: 12px;
+}
+
+.tem-task-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+    color: #212121;
+    line-height: 1.3;
+}
+
+.tem-task-desc {
+    color: #616161;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.tem-task-meta {
+    display: flex;
+    gap: 15px;
+    font-size: 0.85rem;
+    color: #757575;
+    margin-bottom: 18px;
+}
+
+/* Buttons */
+.tem-btn {
+    display: inline-block;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s ease;
+    text-align: center;
+}
+
+.tem-btn-primary {
+    background: #212121;
+    color: #ffffff;
+}
+
+.tem-btn-primary:hover {
+    background: #66bb6a;
+    color: #ffffff;
+}
+
+.tem-btn-outline {
+    background: transparent;
+    color: #212121;
+    border: 2px solid #212121;
+}
+
+.tem-btn-disabled {
+    background: #f5f5f5;
+    color: #9e9e9e;
+    cursor: not-allowed;
+}
+
+/* Forms */
+.tem-form {
+    max-width: 700px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+}
+
+.tem-form-group {
+    margin-bottom: 20px;
+}
+
+.tem-form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #212121;
+    font-size: 0.95rem;
+}
+
+.tem-form-control {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #212121;
+    background: #ffffff;
+    transition: all 0.2s;
+    box-sizing: border-box;
+}
+
+.tem-form-control:focus {
+    outline: none;
+    border-color: #66bb6a;
+    box-shadow: 0 0 0 3px rgba(102, 187, 106, 0.12);
+}
+
+.tem-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.tem-form-message {
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    display: none;
+}
+
+.tem-form-message.success {
+    display: block;
+    background: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #a5d6a7;
+}
+
+.tem-form-message.error {
+    display: block;
+    background: #ffebee;
+    color: #c62828;
+    border: 1px solid #ef9a9a;
+}
+
+/* Task Detail */
+.tem-task-detail {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+    margin-bottom: 30px;
+}
+
+.tem-task-detail h2 {
+    margin-top: 0;
+    color: #212121;
+}
+
+.tem-requirements {
+    background: #f5f5f5;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.tem-requirements h4 {
+    margin-top: 0;
+    color: #424242;
+}
+
+/* Table */
+.tem-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e0e0e0;
+}
+
+.tem-table th,
+.tem-table td {
+    padding: 14px 18px;
+    text-align: left;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.tem-table th {
+    background: #f5f5f5;
+    font-weight: 600;
+    color: #424242;
+}
+
+.tem-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Badges */
+.tem-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.tem-badge-pending {
+    background: #fff3e0;
+    color: #e65100;
+}
+
+.tem-badge-active {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.tem-badge-approved {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.tem-badge-rejected {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.tem-badge-suspended {
+    background: #f5f5f5;
+    color: #616161;
+}
+
+/* Alerts */
+.tem-alert {
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.tem-alert-error {
+    background: #ffebee;
+    color: #c62828;
+    border: 1px solid #ef9a9a;
+}
+
+.tem-alert-success {
+    background: #e8f5e9;
+    color: #2e7d32;
+    border: 1px solid #a5d6a7;
+}
+
+.tem-empty {
+    text-align: center;
+    padding: 40px;
+    color: #757575;
+    font-size: 1.1rem;
+    grid-column: 1 / -1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .tem-form-row {
+        grid-template-columns: 1fr;
+    }
+    .tem-header {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+}
+
+
+/* Info Notice */
+.tem-notice {
+    background: #e3f2fd;
+    border: 1px solid #90caf9;
+    color: #1565c0;
+    padding: 16px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
